@@ -1,0 +1,78 @@
+.titlecards {
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+.titlecards h2 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.card-list {
+  display: flex;
+  overflow-x: scroll;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.card-list::-webkit-scrollbar {
+  display: none;
+}
+
+.card-list .card {
+  position: relative;
+  flex: 0 0 auto;
+  gap: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card-list .card:hover {
+  transform: scale(1.1);
+
+}
+
+.card-list img {
+  width: 260px;           /* Slightly bigger */
+  height: 150px;          /* Add fixed height for uniformity */
+  border-radius: 8px;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+.card-list .card p {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  color: white;
+  font-weight: 600;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+}
+@media (max-width:800px) {
+  .titlecards{
+    margin-top: 20px;
+    margin-bottom: 0;
+  }
+  .titlecards h2{
+    font-size: 20px;
+  }
+  .card-list img{
+    width: 200px;
+  }
+  .card-list p{
+    font-size: 12px;
+  }
+}
+@media (max-width:500px) {
+
+  .titlecards h2{
+    font-size: 14px;
+  }
+  .card-list img{
+    width: 150px;
+  }
+  .card-list p{
+    font-size: 9px;
+  }
+}
